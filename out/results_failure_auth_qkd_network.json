@@ -1,0 +1,160 @@
+{
+ "failure": {
+  "P_pqc": 0.01108890100000004,
+  "P_pqc_without_s": 0.010099,
+  "P_cpqc": 0.0011997900100000347,
+  "P_hyqs": 0.00011099790010000043,
+  "gain": 10.809123496202341,
+  "indep": [
+   0.01099,
+   0.0010999,
+   0.001000999
+  ],
+  "mc": {
+   "pqc": 0.011096666666666666,
+   "cpqc": 0.0011946666666666666,
+   "hyqs": 0.00010366666666666666
+  },
+  "gain_kappa": {
+   "0": {
+    "k0": 10.809123496197355,
+    "k01": 5.713612251313625,
+    "k05": 1.9800200970942086,
+    "k1": 1.0898276035076069
+   },
+   "0.0001": {
+    "k0": 6.159958959942779,
+    "k01": 4.192930297575078,
+    "k05": 1.841184989051307,
+    "k1": 1.0823468872696804
+   },
+   "0.001": {
+    "k0": 1.9791305628287914,
+    "k01": 1.8173501237420706,
+    "k05": 1.369545929382206,
+    "k1": 1.0470484392945543
+   }
+  },
+  "kappa_gain_below_2": 0.5
+ },
+ "auth": {
+  "cols": [
+   "PQC only (ML-DSA)",
+   "Classical + PQC (Ed25519 + ML-DSA)",
+   "HyQS (Ed25519 + ML-DSA)",
+   "HyQS + SLH-DSA"
+  ],
+  "rows": [
+   [
+    "ML-DSA broken after the session",
+    "Secure*",
+    "Secure*",
+    "Secure*",
+    "Secure*"
+   ],
+   [
+    "ML-DSA forgeable during the session",
+    "Exposed (active MITM)",
+    "Secure*",
+    "Secure*",
+    "Secure*"
+   ],
+   [
+    "CRQC and ML-DSA forgery during the session",
+    "Exposed (active MITM)",
+    "Exposed (active MITM)",
+    "Exposed (active MITM)",
+    "Secure*"
+   ],
+   [
+    "CRQC, ML-DSA and SLH-DSA forgeries during the session",
+    "Exposed (active MITM)",
+    "Exposed (active MITM)",
+    "Exposed (active MITM)",
+    "Exposed (active MITM)"
+   ]
+  ]
+ },
+ "qkd": {
+  "max_distance_km": {
+   "asym": 150.41178881094123,
+   "N1e10": 130.315915061316,
+   "N1e9": 110.20229163625541,
+   "N1e8": 79.30216605270947,
+   "nodecoy": 45.03187422062921
+  },
+  "q_threshold": {
+   "10km/None": 0.06332127839928907,
+   "10km/10000000000.0": 0.062405206770682134,
+   "10km/100000000.0": 0.0545753908419639,
+   "25km/None": 0.06304962956224644,
+   "25km/10000000000.0": 0.06172955944546531,
+   "25km/100000000.0": 0.05069939895763719,
+   "50km/None": 0.06266766160972789,
+   "50km/10000000000.0": 0.06020668728044106,
+   "50km/100000000.0": 0.0408794221363294,
+   "75km/None": 0.061829080162505816,
+   "75km/10000000000.0": 0.05709768820228338,
+   "75km/100000000.0": 0.023958691678504042,
+   "100km/None": 0.05915430439593127,
+   "100km/10000000000.0": 0.049442045056487104,
+   "100km/100000000.0": 0.0
+  },
+  "rate_bps_N1e10": {
+   "10km": 18635.58743228186,
+   "25km": 8918.042511395415,
+   "50km": 2576.531915802273,
+   "75km": 709.5988707871177,
+   "100km": 165.31116390713592
+  },
+  "params": {
+   "alpha": 0.21,
+   "eta_bob": 0.045,
+   "Y0": 1.7e-06,
+   "e_d": 0.02,
+   "e0": 0.5,
+   "f": 1.16,
+   "mu": 0.48,
+   "nu": 0.05,
+   "q": 0.5,
+   "clock": 10000000.0
+  }
+ },
+ "network": {
+  "Classical (X25519 + Ed25519)": {
+   "bytes": 128,
+   "tcp_segments": 1,
+   "frames_802154": 2,
+   "airtime_ms": 8.128,
+   "tx_energy_mJ": 0.4242816
+  },
+  "PQC only (ML-KEM-768 + ML-DSA-65)": {
+   "bytes": 5581,
+   "tcp_segments": 4,
+   "frames_802154": 59,
+   "airtime_ms": 239.77599999999998,
+   "tx_energy_mJ": 12.516307199999998
+  },
+  "Hybrid / HyQS (dual signatures)": {
+   "bytes": 5709,
+   "tcp_segments": 4,
+   "frames_802154": 60,
+   "airtime_ms": 243.84,
+   "tx_energy_mJ": 12.728448
+  },
+  "HyQS + SLH-DSA-128s": {
+   "bytes": 13565,
+   "tcp_segments": 10,
+   "frames_802154": 142,
+   "airtime_ms": 577.088,
+   "tx_energy_mJ": 30.123993599999995
+  },
+  "IoT profile (X25519 + ML-KEM-512 + ML-DSA-44)": {
+   "bytes": 4116,
+   "tcp_segments": 3,
+   "frames_802154": 43,
+   "airtime_ms": 174.75199999999998,
+   "tx_energy_mJ": 9.1220544
+  }
+ }
+}
