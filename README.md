@@ -4,8 +4,8 @@ This folder reproduces every number, table and figure added in the revised
 manuscript *Layered Defence Against Quantum Threats: Combining Classical,
 Post-Quantum and Quantum Key Distribution Layers*. All randomness uses fixed seeds.
 
-Add the original script `hyqs_experiments.py` (Figs. 1, 3, 5 and 7 and the
-first-run benchmark) to this folder before publishing the repository.
+The original script `hyqs_experiments.py` (Fig. 1, the intercept-resend BB84 simulation,
+the PLOB and Mosca numbers, and run 1 of the benchmark) belongs in this folder as well.
 
 ## Files
 
@@ -21,15 +21,15 @@ first-run benchmark) to this folder before publishing the repository.
 
 ## Sections of `hyqs_revision_experiments.py`
 
-| Section | Manuscript |
+| Section | Manuscript (14-page version) |
 |---|---|
 | `failure` | Sect. 5.3, Eqs. (6)–(9), Fig. 2, Monte-Carlo check |
 | `auth` | Table 3 |
-| `qkd` | Sect. 5.4, Fig. 4, thresholds and maximum distances |
-| `policy` | Sect. 6.3, Tables 5–6, Fig. 6, reserve sweep (≈10 min) |
-| `network` | Table 9 |
+| `qkd` | Sect. 5.4, Fig. 3, thresholds and maximum distances |
+| `policy` | Sect. 6.3, Tables 5–6, Fig. 4, reserve sweep (≈10 min) |
+| `network` | Sect. 6.5, network and radio cost |
 | `bench` | Table 7 (summarises `out/bench_session*.json`) |
-| `postproc` | Table 8 |
+| `postproc` | Sect. 6.5, QKD post-processing |
 
 ## How to reproduce
 
